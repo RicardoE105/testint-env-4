@@ -1,0 +1,19 @@
+{
+  "id": "jrqC5eXS9jDsuQZr",
+  "name": "whatever",
+  "columns": [
+    {
+      "id": "ZUBqZyFU62jkZhg6",
+      "name": "name",
+      "type": "string",
+      "index": 0
+    }
+  ],
+  "ownedBy": {
+    "type": "personal",
+    "projectId": "GaoFTg1EtSnSW68y",
+    "projectName": "ricardo espinoza <ricardo@n8n.io>"
+  },
+  "createdAt": "2026-01-19T19:20:35.190Z",
+  "updatedAt": "2026-01-19T19:20:42.706Z"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "_Wddfddzgn43zFtgrD5rs",
+  "name": "My workflow",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "be4de817-fdc3-45c9-857a-9edb4e7ea00e",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        208,
+        0
+      ],
+      "id": "ac1b6d67-aff2-4e63-8441-90d274359bbf",
+      "name": "Edit Fields"
+    },
+    {
+      "parameters": {
+        "resource": "table",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        416,
+        0
+      ],
+      "id": "7504bdbf-e396-4a74-bac9-55d9f634e22a",
+      "name": "List data tables"
+    }
+  ],
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields": {
+      "main": [
+        [
+          {
+            "node": "List data tables",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": false
+  },
+  "triggerCount": 0,
+  "versionId": "e7f540b8-b2ec-49e8-a5bf-1223a1f00fb6",
+  "owner": {
+    "type": "personal",
+    "projectId": "GaoFTg1EtSnSW68y",
+    "projectName": "ricardo espinoza <ricardo@n8n.io>",
+    "personalEmail": "ricardo@n8n.io"
+  },
+  "parentFolderId": null,
+  "isArchived": false
+}
