@@ -7,6 +7,12 @@
       "name": "name",
       "type": "string",
       "index": 0
+    },
+    {
+      "id": "jImlwXrISovbKu6A",
+      "name": "age",
+      "type": "number",
+      "index": 1
     }
   ],
   "ownedBy": {
@@ -15,5 +21,5 @@
     "projectName": "ricardo espinoza <ricardo@n8n.io>"
   },
   "createdAt": "2026-01-19T19:20:35.190Z",
-  "updatedAt": "2026-01-19T19:20:42.706Z"
+  "updatedAt": "2026-01-19T19:54:48.380Z"
 }
