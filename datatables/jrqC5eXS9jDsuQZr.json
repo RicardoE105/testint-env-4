@@ -19,6 +19,12 @@
       "name": "sasasas",
       "type": "string",
       "index": 2
+    },
+    {
+      "id": "Wx1YSta2G38VTCjn",
+      "name": "ZzZ",
+      "type": "string",
+      "index": 3
     }
   ],
   "ownedBy": {
@@ -28,5 +34,5 @@
     "personalEmail": "ricardo@n8n.io"
   },
   "createdAt": "2026-01-19T19:20:35.190Z",
-  "updatedAt": "2026-01-21T18:38:00.463Z"
+  "updatedAt": "2026-01-21T18:48:28.574Z"
 }
