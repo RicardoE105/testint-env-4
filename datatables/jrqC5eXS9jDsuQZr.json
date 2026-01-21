@@ -13,13 +13,20 @@
       "name": "age",
       "type": "number",
       "index": 1
+    },
+    {
+      "id": "6PYaKJ4L7gFwKReD",
+      "name": "sasasas",
+      "type": "string",
+      "index": 2
     }
   ],
   "ownedBy": {
     "type": "personal",
     "projectId": "GaoFTg1EtSnSW68y",
-    "projectName": "ricardo espinoza <ricardo@n8n.io>"
+    "projectName": "ricardo espinoza <ricardo@n8n.io>",
+    "personalEmail": "ricardo@n8n.io"
   },
   "createdAt": "2026-01-19T19:20:35.190Z",
-  "updatedAt": "2026-01-19T19:54:48.380Z"
+  "updatedAt": "2026-01-21T18:38:00.463Z"
 }
